@@ -50,3 +50,54 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 });
+
+// Timeline: when it scrolls into view, the big years fill in one after another.
+(function () {
+    const timeline = document.querySelector('.timeline-container');
+    if (!timeline) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced || !('IntersectionObserver' in window)) {
+        timeline.classList.add('is-visible');
+        return;
+    }
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                timeline.classList.add('is-visible');
+                observer.disconnect();
+            }
+        });
+    }, { threshold: 0.35 });
+    observer.observe(timeline);
+})();
+
+// Skills: click one and "used in" opens right under it
+(function () {
+    var buttons = document.querySelectorAll('#skills .skill');
+    if (!buttons.length) return;
+    var projectNames = ['Applyd', 'BookNook', 'domainsbillig.de', 'StendenScape', 'StorySpots', 'Task Manager', 'Art installation'];
+
+    buttons.forEach(function (btn) {
+        btn.setAttribute('aria-expanded', 'false');
+        var proof = document.createElement('p');
+        proof.className = 'skill-proof';
+        var used = btn.dataset.used;
+        proof.appendChild(document.createTextNode('used in ' + used + ' '));
+        var isProject = used.split(',').some(function (u) { return projectNames.indexOf(u.trim()) > -1; });
+        if (isProject) {
+            var a = document.createElement('a');
+            a.href = 'projects.html';
+            a.textContent = 'see projects \u2192';
+            proof.appendChild(a);
+        }
+        btn.parentNode.appendChild(proof);
+
+        btn.addEventListener('click', function () {
+            var open = btn.classList.contains('is-active');
+            buttons.forEach(function (b) { b.classList.remove('is-active'); b.setAttribute('aria-expanded', 'false'); });
+            if (!open) { btn.classList.add('is-active'); btn.setAttribute('aria-expanded', 'true'); }
+        });
+    });
+    var start = Array.prototype.find.call(buttons, function (b) { return b.textContent.trim() === 'React'; });
+    if (start) start.click();
+})();

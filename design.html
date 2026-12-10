@@ -8,15 +8,12 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
     />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <header>
-      <h1>Design Portfolio</h1>
-      <p class="subtitle">Visual storytelling through design</p>
-    </header>
-
     <nav>
+      <a href="index.html" class="nav-name">fajar.butt</a>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="projects.html">Projects</a></li>
@@ -24,23 +21,25 @@
         <li><a href="index.html#contact">Contact</a></li>
       </ul>
     </nav>
+    <header class="page-head">
+      <p class="kicker">[ design ]</p>
+      <h1>Design work</h1>
+      <p class="page-intro">Before IT, I trained in graphic &amp; object design. This is a selection of that work, from branding and print to UI.</p>
+    </header>
 
     <section id="design-skills">
-      <h2>Design Skills</h2>
-      <div class="skills-container">
-        <!-- Graphic Design -->
+      <h2 class="sec-head">What I do</h2>
+      <div class="design-skills">
         <div class="skill-card">
           <i class="fas fa-paint-brush"></i>
           <h3>Graphic Design</h3>
           <ul>
-            <li>Print & Digital Design</li>
+            <li>Print &amp; Digital Design</li>
             <li>Brand Identity</li>
             <li>Publication Layout</li>
             <li>Packaging Design</li>
           </ul>
         </div>
-
-        <!-- UI/UX -->
         <div class="skill-card">
           <i class="fas fa-mobile-alt"></i>
           <h3>UI/UX Design</h3>
@@ -50,26 +49,21 @@
             <li>Design Systems</li>
           </ul>
         </div>
-
-        <!-- Video & Editing -->
         <div class="skill-card">
           <i class="fas fa-video"></i>
           <h3>Video Editing</h3>
           <ul>
-            <li>Video Editing</li>
-            <li>Cutting & Transitions</li>
-            <li>Subtitles & Effects</li>
+            <li>Cutting &amp; Transitions</li>
+            <li>Subtitles &amp; Effects</li>
           </ul>
         </div>
-
-        <!-- Tools -->
         <div class="skill-card">
           <i class="fas fa-tools"></i>
           <h3>Tools</h3>
           <ul>
             <li>Adobe Creative Suite</li>
             <li>Figma</li>
-            <li>Filmora/Capcut</li>
+            <li>Filmora / CapCut</li>
             <li>Canva</li>
           </ul>
         </div>
@@ -77,7 +71,7 @@
     </section>
 
     <section id="design-gallery">
-      <h2>Design Showcase</h2>
+      <h2 class="sec-head">Showcase</h2>
       <div class="gallery-filter">
         <button class="filter-btn active" data-filter="all">All Work</button>
         <button class="filter-btn" data-filter="graphic">Graphic Design</button>
@@ -89,21 +83,49 @@
       </div>
 
       <div class="gallery-grid">
-        <!-- Album Cover Design -->
-        <div class="gallery-item graphic" data-category="graphic">
+        <div class="gallery-item ui" data-category="ui">
           <div class="document-preview">
-            <img src="images/cover/cover.png" alt="Album Cover Design" />
+            <img src="images/cover/applyd-design.jpg" alt="Applyd design system: logo, palette, type, status pills and components" />
           </div>
           <div class="item-info">
-            <h3>Album Cover Design</h3>
-            <p>CD packaging + moodboard</p>
-            <button class="view-btn" onclick="openPdf('pdfs/album-cover.pdf')">
+            <h3>Applyd Design System</h3>
+            <p>Logo, palette, type &amp; components</p>
+            <a href="https://applyd-4449.vercel.app/" class="view-btn" target="_blank">View Live App</a>
+          </div>
+        </div>
+
+        <div class="gallery-item ui" data-category="ui">
+          <div class="document-preview">
+            <img src="images/cover/figma.png" alt="Figma Prototype" />
+          </div>
+          <div class="item-info">
+            <h3>Figma App Prototype</h3>
+            <p>UI originally made in Adobe XD</p>
+            <a
+              href="https://www.figma.com/proto/efZKKZbQtilsSRm1P0oDz9/2ndHand?node-id=0-1&t=HOHZLtZBc4wwIrcy-1"
+              class="view-btn"
+              target="_blank"
+              >View Prototype</a
+            >
+          </div>
+        </div>
+
+        <div class="gallery-item corporate" data-category="corporate">
+          <div class="document-preview">
+            <img src="images/cover/design-manual.png" alt="Design Manual" />
+          </div>
+          <div class="item-info">
+            <h3>Corporate Design Manual</h3>
+            <p>Brand guidelines</p>
+            <button
+              class="view-btn"
+              onclick="openPdf('pdfs/design-manual.pdf')"
+            >
               View Full PDF
             </button>
           </div>
         </div>
 
-        <!-- Corporate Design -->
         <div class="gallery-item corporate" data-category="corporate">
           <div class="document-preview">
             <img
@@ -123,24 +145,6 @@
           </div>
         </div>
 
-        <!-- Design Manual -->
-        <div class="gallery-item corporate" data-category="corporate">
-          <div class="document-preview">
-            <img src="images/cover/design-manual.png" alt="Design Manual" />
-          </div>
-          <div class="item-info">
-            <h3>Corporate Design Manual</h3>
-            <p>Brand guidelines</p>
-            <button
-              class="view-btn"
-              onclick="openPdf('pdfs/design-manual.pdf')"
-            >
-              View Full PDF
-            </button>
-          </div>
-        </div>
-
-        <!-- Leporello Design -->
         <div class="gallery-item corporate" data-category="corporate">
           <div class="document-preview">
             <img src="images/cover/leporello.png" alt="Leporello Design" />
@@ -154,41 +158,6 @@
           </div>
         </div>
 
-        <!-- Calendar Design -->
-        <div class="gallery-item publication" data-category="publication">
-          <div class="document-preview">
-            <img src="images/cover/calendar.png" alt="Calendar Design" />
-          </div>
-          <div class="item-info">
-            <h3>Reset Calendar</h3>
-            <p>2nd year project</p>
-            <button
-              class="view-btn"
-              onclick="openPdf('pdfs/calendar-design.pdf')"
-            >
-              View Full PDF
-            </button>
-          </div>
-        </div>
-
-        <!-- Calendar Documentation -->
-        <div class="gallery-item publication" data-category="publication">
-          <div class="document-preview">
-            <img
-              src="images/cover/calendar-docs.png"
-              alt="Calendar Documentation"
-            />
-          </div>
-          <div class="item-info">
-            <h3>Calendar Documentation</h3>
-            <p>Process and concept</p>
-            <button class="view-btn" onclick="openPdf('pdfs/calendar-doc.pdf')">
-              View Full PDF
-            </button>
-          </div>
-        </div>
-
-        <!-- Layout Design -->
         <div class="gallery-item graphic" data-category="graphic">
           <div class="document-preview">
             <img src="images/cover/layout-design.png" alt="Layout Design" />
@@ -205,65 +174,16 @@
           </div>
         </div>
 
-        <!-- Figma Prototype -->
-        <div class="gallery-item ui" data-category="ui">
+        <div class="gallery-item publication" data-category="publication">
           <div class="document-preview">
-            <img src="images/cover/figma.png" alt="Figma Prototype" />
+            <img src="images/cover/calendar.png" alt="Calendar Design" />
           </div>
           <div class="item-info">
-            <h3>Figma App Prototype</h3>
-            <p>UI originally made in Adobe XD</p>
-            <a
-              href="https://www.figma.com/proto/efZKKZbQtilsSRm1P0oDz9/2ndHand?node-id=0-1&t=HOHZLtZBc4wwIrcy-1"
-              class="view-btn"
-              target="_blank"
-              >View Prototype</a
-            >
-          </div>
-        </div>
-
-        <!-- Art Portfolio -->
-        <div class="gallery-item graphic" data-category="graphic">
-          <div class="document-preview">
-            <img src="images/cover/portfolio.png" alt="Art Portfolio" />
-          </div>
-          <div class="item-info">
-            <h3>Art Portfolio</h3>
-            <p>1st year collection</p>
+            <h3>Reset Calendar</h3>
+            <p>2nd year project</p>
             <button
               class="view-btn"
-              onclick="openPdf('pdfs/art-portfolio.pdf')"
-            >
-              View Full PDF
-            </button>
-          </div>
-        </div>
-
-        <!-- Poster Design -->
-        <div class="gallery-item graphic" data-category="graphic">
-          <div class="document-preview">
-            <img src="images/cover/poster-design.jpg" alt="Poster Design" />
-          </div>
-          <div class="item-info">
-            <h3>Poster Design</h3>
-            <p>Typography & layout</p>
-            <button class="view-btn" onclick="openPdf('pdfs/plakat.pdf')">
-              View Full PDF
-            </button>
-          </div>
-        </div>
-
-        <!-- Screen Design -->
-        <div class="gallery-item ui" data-category="ui">
-          <div class="document-preview">
-            <img src="images/cover/toolkit.png" alt="Screen Design" />
-          </div>
-          <div class="item-info">
-            <h3>Screen Design</h3>
-            <p>Moodboard + toolkit</p>
-            <button
-              class="view-btn"
-              onclick="openPdf('pdfs/screen-design.pdf')"
+              onclick="openPdf('pdfs/calendar-design.pdf')"
             >
               View Full PDF
             </button>
@@ -283,7 +203,7 @@
     </div>
 
     <footer>
-      <p>© 2025 Fajar Butt. All rights reserved.</p>
+      <p>© 2026 Fajar Butt. All rights reserved.</p>
     </footer>
     <script src="js/script.js"></script>
   </body>

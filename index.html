@@ -4,15 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Fajar | IT Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/script.js" defer></script>
   </head>
   <body>
-    <header>
-      <h1>Fajar Butt</h1>
-      <p class="subtitle">IT Student & Developer<br>Cologne, Germany</p>
-    </header>
     <nav>
+      <a href="index.html" class="nav-name">fajar.butt</a>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="projects.html">Projects</a></li>
@@ -20,12 +18,28 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+    <header class="hero">
+      <div class="hero-text">
+        <p class="kicker">[ developer with a design background ]</p>
+        <h1>Fajar Butt</h1>
+        <p class="hero-now">currently: applied AI semester at NHL Stenden</p>
+      </div>
+      <div class="ticket" role="img" aria-label="Open to a graduation internship in Germany from February 2027">
+        <div class="ticket-main">
+          <span class="ticket-small">admit one</span>
+          <strong>Graduation internship</strong>
+          <span>Germany &middot; from Feb 2027</span>
+        </div>
+        <div class="ticket-stub"><span>open</span></div>
+      </div>
+    </header>
 
     <section id="about">
-      <h2>My Dual Perspective</h2>
+      <h2 class="visually-hidden">How I work</h2>
       <div class="two-column">
-        <div class="column">
-          <h3>As a Developer</h3>
+        <div class="column persp win">
+          <div class="win-bar win-dark" aria-hidden="true"><i></i><i></i><i></i><span>developer.js</span></div>
+          <h3><span class="bracket">[ as a developer ]</span></h3>
           <p>
             I focus on building reliable, maintainable software with a strong emphasis on clarity and usability.
           </p>
@@ -35,8 +49,9 @@
             <li>UX considerations integrated into development decisions</li>
           </ul>
         </div>
-        <div class="column">
-          <h3>As a Designer</h3>
+        <div class="column persp win">
+          <div class="win-bar win-light" aria-hidden="true"><i></i><i></i><i></i><span>designer.fig</span></div>
+          <h3><span class="bracket">[ as a designer ]</span></h3>
           <p>
             My design background helps me create interfaces that are intuitive, efficient, and respectful of the user’s time.
           </p>
@@ -47,26 +62,32 @@
           </ul>
         </div>
       </div>
+    </section>
 
+    <section id="journey">
+      <div class="journey-head">
+        <h2 class="sec-head">My journey</h2>
+        <p class="scroll-hint" aria-hidden="true">scroll &rarr;</p>
+      </div>
       <div class="timeline-container">
         <div class="timeline-line"></div>
         <div class="timeline-horizontal">
           <div class="timeline-item">
             <div class="timeline-card">
-              <div class="timeline-date">2020-2023</div>
-              <h3 class="timeline-title">Design Education</h3>
+              <div class="timeline-date">2020–2023</div>
+              <h3 class="timeline-title">Graphic &amp; Object Design</h3>
               <p class="timeline-desc">
-                Graphic & Object Design with Adobe Creative Suite
+                Adolph-Kolping-Berufskolleg, Germany
               </p>
             </div>
           </div>
 
           <div class="timeline-item">
             <div class="timeline-card">
-              <div class="timeline-date">2023-Present</div>
-              <h3 class="timeline-title">IT Degree</h3>
+              <div class="timeline-date">2023–now</div>
+              <h3 class="timeline-title">BSc Information Technology</h3>
               <p class="timeline-desc">
-                BSc in Information Technology with software development focus
+                NHL Stenden University of Applied Sciences
               </p>
             </div>
           </div>
@@ -74,9 +95,9 @@
           <div class="timeline-item">
             <div class="timeline-card">
               <div class="timeline-date">2024</div>
-              <h3 class="timeline-title">First Hackathon Win</h3>
+              <h3 class="timeline-title">1st Place Hackathon</h3>
               <p class="timeline-desc">
-                Team-based blockchain contract software project, awarded 1st place
+                Team project: blockchain contract software
               </p>
             </div>
           </div>
@@ -84,9 +105,29 @@
           <div class="timeline-item">
             <div class="timeline-card">
               <div class="timeline-date">2025</div>
-              <h3 class="timeline-title">Digital Intelligence Minor</h3>
+              <h3 class="timeline-title">Minor Digital Intelligence</h3>
               <p class="timeline-desc">
-                Web analytics & data-driven projects <br> Saxion (UAS)
+                Saxion University of Applied Sciences
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-card">
+              <div class="timeline-date">2026</div>
+              <h3 class="timeline-title">Web Developer Intern</h3>
+              <p class="timeline-desc">
+                Milkycode GmbH, digital agency in Cologne
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-card">
+              <div class="timeline-date">Now</div>
+              <h3 class="timeline-title">Applied AI Semester</h3>
+              <p class="timeline-desc">
+                NHL Stenden University of Applied Sciences
               </p>
             </div>
           </div>
@@ -100,48 +141,63 @@
     </section>
 
     <section id="skills">
-      <h2>Technical Skills</h2>
+      <h2 class="sec-head">Technical skills</h2>
+      <div class="skills-layout">
       <div class="skills-container">
         <div class="skill-category">
-          <h3>Comfortable With</h3>
+          <h3>Comfortable with</h3>
           <ul>
-            <li>Java</li>
-            <li>HTML/CSS</li>
-            <li>PHP</li>
-            <li>GIT</li>
-            <li>C#</li>
-            <li>Unity</li>
-            <li>WordPress</li>
+            <li><button type="button" class="skill" data-used="Task Manager"><img class="skill-icon" src="images/icons/java.svg" alt="" /><span class="skill-name">Java</span></button></li>
+            <li><button type="button" class="skill" data-used="Applyd, BookNook, domainsbillig.de"><img class="skill-icon" src="images/icons/html5.svg" alt="" /><span class="skill-name">HTML/CSS</span></button></li>
+            <li><button type="button" class="skill" data-used="domainsbillig.de"><img class="skill-icon" src="images/icons/php.svg" alt="" /><span class="skill-name">PHP</span></button></li>
+            <li><button type="button" class="skill" data-used="every project"><img class="skill-icon" src="images/icons/git.svg" alt="" /><span class="skill-name">Git</span></button></li>
+            <li><button type="button" class="skill" data-used="StendenScape"><img class="skill-icon" src="images/icons/csharp.svg" alt="" /><span class="skill-name">C#</span></button></li>
+            <li><button type="button" class="skill" data-used="StendenScape"><img class="skill-icon" src="images/icons/unity.svg" alt="" /><span class="skill-name">Unity</span></button></li>
+            <li><button type="button" class="skill" data-used="domainsbillig.de"><img class="skill-icon" src="images/icons/wordpress.svg" alt="" /><span class="skill-name">WordPress</span></button></li>
           </ul>
         </div>
         <div class="skill-category">
-          <h3>Expanding Skills</h3>
+          <h3>Expanding</h3>
           <ul>
-            <li>Kotlin</li>
-            <li>React</li>
-            <li>Node.js</li>
-            <li>Python</li>
-            <li>JavaScript</li>
-            <li>.NET</li>
+            <li><button type="button" class="skill" data-used="Applyd, BookNook"><img class="skill-icon" src="images/icons/react.svg" alt="" /><span class="skill-name">React</span></button></li>
+            <li><button type="button" class="skill" data-used="Applyd, domainsbillig.de"><img class="skill-icon" src="images/icons/javascript.svg" alt="" /><span class="skill-name">JavaScript</span></button></li>
+            <li><button type="button" class="skill" data-used="Netflix-style API (2nd-year uni project)"><img class="skill-icon" src="images/icons/angular.svg" alt="" /><span class="skill-name">Angular</span></button></li>
+            <li><button type="button" class="skill" data-used="Applyd, Netflix-style API (2nd-year uni project)"><img class="skill-icon" src="images/icons/tailwind.svg" alt="" /><span class="skill-name">Tailwind</span></button></li>
+            <li><button type="button" class="skill" data-used="BookNook"><img class="skill-icon" src="images/icons/nodejs.svg" alt="" /><span class="skill-name">Node.js</span></button></li>
+            <li><button type="button" class="skill" data-used="StorySpots"><img class="skill-icon" src="images/icons/kotlin.svg" alt="" /><span class="skill-name">Kotlin</span></button></li>
+            <li><button type="button" class="skill" data-used="Art installation"><img class="skill-icon" src="images/icons/python.svg" alt="" /><span class="skill-name">Python</span></button></li>
+            <li><button type="button" class="skill" data-used="Netflix-style API (2nd-year uni project)"><img class="skill-icon" src="images/icons/dotnetcore.svg" alt="" /><span class="skill-name">.NET</span></button></li>
+            <li><button type="button" class="skill" data-used="Applied AI semester"><span class="skill-icon skill-icon-ai" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg></span><span class="skill-name">AI agents &amp; MCP</span></button></li>
           </ul>
         </div>
         <div class="skill-category">
-          <h3>Design Tools</h3>
+          <h3>Design tools</h3>
           <ul>
-            <li>Adobe Creative Suite</li>
-            <li>Figma/UI Design</li>
-            <li>3D Modeling (Blender)</li>
-            <li>Canva</li>
+            <li><button type="button" class="skill" data-used="UI design, Applyd"><img class="skill-icon" src="images/icons/figma.svg" alt="" /><span class="skill-name">Figma</span></button></li>
+            <li><button type="button" class="skill" data-used="Graphic &amp; Object Design training, design work"><img class="skill-icon" src="images/icons/photoshop.svg" alt="" /><span class="skill-name">Adobe Creative Suite</span></button></li>
+            <li><button type="button" class="skill" data-used="StendenScape"><img class="skill-icon" src="images/icons/blender.svg" alt="" /><span class="skill-name">Blender</span></button></li>
+            <li><button type="button" class="skill" data-used="Graphic &amp; Object Design training, branding &amp; design work"><img class="skill-icon" src="images/icons/canva.svg" alt="" /><span class="skill-name">Canva</span></button></li>
           </ul>
         </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="hello" class="band">
+      <div class="band-inner">
+      <h2 class="sec-head">About me</h2>
+      <div class="about">
+        <p class="about-text">When I&rsquo;m not coding, I&rsquo;m usually taking photos, journalling, reading or at a concert. Most of what I do is creative in some way, and that carries over into how I design and build.</p>
+      </div>
       </div>
     </section>
 
     <section id="contact">
-      <h2>Let's Talk</h2>
+      <h2 class="sec-head">Let&rsquo;s talk</h2>
       <p>
-        I'd love to discuss how I could contribute to your team. Feel free to
-        reach out!
+        I'm looking for a graduation internship in Germany, starting February
+        2027. I'd love to discuss how I could contribute to your team. Feel free
+        to reach out!
       </p>
       <div class="contact-links">
         <a href="mailto:buttfajar33@gmail.com">Email</a>
@@ -153,7 +209,7 @@
     </section>
 
     <footer>
-      <p>© 2025 Fajar Butt. All rights reserved.</p>
+      <p>© 2026 Fajar Butt. All rights reserved.</p>
     </footer>
   </body>
 </html>
