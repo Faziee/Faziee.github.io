@@ -4,15 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Projects | Fajar</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <h1>My Projects</h1>
-        <p class="subtitle">Practical applications of my skills</p>
-    </header>
-
     <nav>
+      <a href="index.html" class="nav-name">fajar.butt</a>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="projects.html">Projects</a></li>
@@ -20,9 +17,14 @@
             <li><a href="index.html#contact">Contact</a></li>
         </ul>
     </nav>
+    <header class="page-head">
+        <p class="kicker">[ projects ]</p>
+        <h1>Things I&rsquo;ve built</h1>
+        <p class="page-intro">A mix of my own projects, uni work and client work from my internship. Each card shows what I did and what I used.</p>
+    </header>
 
     <section id="projects">
-        <div class="project-card featured">
+        <div data-label="[web app / AI]" class="project-card featured">
             <div class="project-header">
                 <h2>Applyd - Internship Tracker</h2>
                 <span class="project-badge">Featured</span>
@@ -32,7 +34,7 @@
                 <div class="project-details">
                     <div class="project-meta">
                         <div><strong>Role:</strong> Designer &amp; Developer</div>
-                        <div><strong>Technologies:</strong> React, Tailwind CSS, Gemini API, Vercel</div>
+                        <div class="built-with"><strong>Built with</strong><div class="tags"><span>React</span><span>Tailwind CSS</span><span>Gemini API</span><span>Vercel</span></div></div>
                     </div>
                     <p class="project-description">An internship tracker where users paste a job posting and the company, role, deadline and skills are filled in automatically. Built with React and the Gemini API, it has a drag-and-drop board and shows how well each job fits the user's skills.</p>
                     <div class="project-links">
@@ -45,7 +47,7 @@
 
 
         <div class="projects-grid">
-            <div class="project-card">
+            <div data-label="[3D game]" class="project-card">
                 <div class="project-header">
                     <h3>StendenScape - 3D University Game</h3>
                 </div>
@@ -53,7 +55,7 @@
                     <div class="project-details">
                         <div class="project-meta">
                             <div><strong>Role:</strong> Gameplay Developer &amp; 3D Designer</div>
-                            <div><strong>Technologies:</strong> Unity, C#, Blender</div>
+                            <div class="built-with"><strong>Built with</strong><div class="tags"><span>Unity</span><span>C#</span><span>Blender</span></div></div>
                         </div>
                         <p class="project-description">Developed a 3D exploration game from scratch based on NHL Stenden University for incoming students to explore before their arrival. Supervisors liked it so much that the university selected it for deployment.</p>
                         <div class="project-links">
@@ -63,7 +65,7 @@
                 </div>
             </div>
 
-            <div class="project-card">
+            <div data-label="[client work / web]" class="project-card">
                 <div class="project-header">
                     <h3>domainsbillig.de - Domain &amp; Hosting Platform</h3>
                 </div>
@@ -71,7 +73,7 @@
                     <div class="project-details">
                         <div class="project-meta">
                             <div><strong>Role:</strong> Web Developer Intern · Milkycode GmbH</div>
-                            <div><strong>Technologies:</strong> WordPress, WHMCS, PHP, JavaScript, CSS, Stripe</div>
+                            <div class="built-with"><strong>Built with</strong><div class="tags"><span>WordPress</span><span>WHMCS</span><span>PHP</span><span>JavaScript</span><span>CSS</span><span>Stripe</span></div></div>
                         </div>
                         <p class="project-description">A self-service platform where customers can find a domain, buy hosting, and manage it all in one place. Designed the branding, built a custom domain search with AI suggestions, and reworked the client portal and checkout into one seamless experience.</p>
                         <div class="project-links">
@@ -81,7 +83,7 @@
                 </div>
             </div>
 
-            <div class="project-card">
+            <div data-label="[art installation / data]" class="project-card">
                 <div class="project-header">
                     <h3>Interactive Art Installation</h3>
                 </div>
@@ -89,7 +91,7 @@
                     <div class="project-details">
                         <div class="project-meta">
                             <div><strong>Role:</strong> Developer</div>
-                            <div><strong>Technologies:</strong> Python, Hardware, HTML/CSS, PostgreSQL</div>
+                            <div class="built-with"><strong>Built with</strong><div class="tags"><span>Python</span><span>Hardware</span><span>HTML/CSS</span><span>PostgreSQL</span></div></div>
                         </div>
                         <p class="project-description">Developed a text-to-speech system for <a class="cta-link" href="https://arcadia.frl/agenda/184256/kijkmannen">ARCADIA 2025</a> that scrapes real-time data from social media based on hashtags and plays it through an interactive art installation. Uses sentiment analysis to filter and flag social media posts.</p>  
                         <div class="project-links">    
@@ -99,7 +101,7 @@
                 </div>
             </div>
 
-            <div class="project-card">
+            <div data-label="[web app]" class="project-card">
               <div class="project-header">
                   <h3>BookNook - Reading Tracker</h3>
               </div>
@@ -107,7 +109,7 @@
                   <div class="project-details">
                       <div class="project-meta">
                           <div><strong>Role:</strong> Full-stack Developer</div>
-                          <div><strong>Technologies:</strong> React, Node.js, Tailwind CSS</div>
+                          <div class="built-with"><strong>Built with</strong><div class="tags"><span>React</span><span>Node.js</span><span>Tailwind CSS</span></div></div>
                       </div>
                       <p class="project-description">
                         A full-stack reading tracker and book recommendation app that lets users log progress, write reviews, and get randomized suggestions. Built with React and styled using Tailwind, it emphasizes clean UX and user engagement.
@@ -120,7 +122,7 @@
               </div>
            </div>
 
-           <div class="project-card">
+           <div data-label="[android app]" class="project-card">
             <div class="project-header">
                 <h3>StorySpots - Android App</h3>
             </div>
@@ -128,7 +130,7 @@
                 <div class="project-details">
                     <div class="project-meta">
                         <div><strong>Role:</strong> Full-stack Developer</div>
-                        <div><strong>Technologies:</strong> Kotlin, Jetpack Compose, Firebase, Mapbox, One Signal</div>
+                        <div class="built-with"><strong>Built with</strong><div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Firebase</span><span>Mapbox</span><span>One Signal</span></div></div>
                     </div>
                     <p class="project-description"> An Android map app where users drop "story pins", photos, comments, or memories, on real-world locations. Built with Mapbox and Firebase, it supports real-time updates, push notifications, and collaborative mapping.</p>
                     <div class="project-links">
@@ -138,7 +140,7 @@
             </div>
          </div>
 
-            <div class="project-card">
+            <div data-label="[desktop app]" class="project-card">
                 <div class="project-header">
                     <h3>Task Manager - Java Desktop Application</h3>
                 </div>
@@ -146,7 +148,7 @@
                     <div class="project-details">
                         <div class="project-meta">
                             <div><strong>Role:</strong> Developer</div>
-                            <div><strong>Technologies:</strong> Java, Swing, Gradle, Gson, FlatLaf</div>
+                            <div class="built-with"><strong>Built with</strong><div class="tags"><span>Java</span><span>Swing</span><span>Gradle</span><span>Gson</span><span>FlatLaf</span></div></div>
                         </div>
                         <p class="project-description">
                             A Java desktop task manager that lets users create, prioritise, and complete tasks with JSON-based persistence and a clean Swing UI. Focused on usability, visual clarity, and a maintainable architecture.
